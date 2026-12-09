@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09 06:09 NZ",
+ "updated": "2026-12-09 17:53 NZ",
  "since": "2026-10-16",
  "min_games_to_act": 100,
  "headline": {
@@ -598,6 +598,25 @@
   {
    "ko_nz": "Sun 06 Dec 08:45",
    "league": "Ligue 1",
+   "match": "Lens v Le Havre",
+   "pick": "Lens win",
+   "chance": 0.699,
+   "label": "Swing",
+   "called": "2-0",
+   "actual": "0-1",
+   "right": false,
+   "exact": false,
+   "goals": 1,
+   "over_chance": 0.629,
+   "why": [
+    "Wrong: the model had Lens win at 70%; the actual result (away win) had 9%, a big upset.",
+    "Goals well below forecast: 1 v 3.3 expected.",
+    "Match events: UNKNOWN (no event feed for this game)."
+   ]
+  },
+  {
+   "ko_nz": "Sun 06 Dec 08:45",
+   "league": "Ligue 1",
    "match": "Paris FC v Le Mans",
    "pick": "Paris FC win",
    "chance": 0.645,
@@ -616,20 +635,20 @@
   },
   {
    "ko_nz": "Sun 06 Dec 08:45",
-   "league": "Ligue 1",
-   "match": "Lens v Le Havre",
-   "pick": "Lens win",
-   "chance": 0.699,
-   "label": "Swing",
+   "league": "Serie A",
+   "match": "Napoli v Lecce",
+   "pick": "Napoli win",
+   "chance": 0.724,
+   "label": "Banker",
    "called": "2-0",
    "actual": "0-1",
    "right": false,
    "exact": false,
    "goals": 1,
-   "over_chance": 0.629,
+   "over_chance": 0.605,
    "why": [
-    "Wrong: the model had Lens win at 70%; the actual result (away win) had 9%, a big upset.",
-    "Goals well below forecast: 1 v 3.3 expected.",
+    "Wrong: the model had Napoli win at 72%; the actual result (away win) had 10%, a big upset.",
+    "Goals well below forecast: 1 v 3.2 expected.",
     "Match events: UNKNOWN (no event feed for this game)."
    ]
   },
@@ -670,21 +689,20 @@
    ]
   },
   {
-   "ko_nz": "Sun 06 Dec 08:45",
-   "league": "Serie A",
-   "match": "Napoli v Lecce",
-   "pick": "Napoli win",
-   "chance": 0.724,
-   "label": "Banker",
-   "called": "2-0",
-   "actual": "0-1",
-   "right": false,
-   "exact": false,
-   "goals": 1,
-   "over_chance": 0.605,
+   "ko_nz": "Sun 06 Dec 06:30",
+   "league": "Bundesliga",
+   "match": "Eintracht Frankfurt v Werder Bremen",
+   "pick": "Eintracht Frankfurt win",
+   "chance": 0.461,
+   "label": "Swing",
+   "called": "2-1",
+   "actual": "2-1",
+   "right": true,
+   "exact": true,
+   "goals": 3,
+   "over_chance": 0.664,
    "why": [
-    "Wrong: the model had Napoli win at 72%; the actual result (away win) had 10%, a big upset.",
-    "Goals well below forecast: 1 v 3.2 expected.",
+    "Right: the model's pick (Eintracht Frankfurt win) had 46%.",
     "Match events: UNKNOWN (no event feed for this game)."
    ]
   },
@@ -722,24 +740,6 @@
    "why": [
     "Wrong: the model had Brighton win at 41%; the actual result (draw) had 25%, an upset.",
     "Goals well below forecast: 0 v 2.9 expected.",
-    "Match events: UNKNOWN (no event feed for this game)."
-   ]
-  },
-  {
-   "ko_nz": "Sun 06 Dec 06:30",
-   "league": "Bundesliga",
-   "match": "Eintracht Frankfurt v Werder Bremen",
-   "pick": "Eintracht Frankfurt win",
-   "chance": 0.461,
-   "label": "Swing",
-   "called": "2-1",
-   "actual": "2-1",
-   "right": true,
-   "exact": true,
-   "goals": 3,
-   "over_chance": 0.664,
-   "why": [
-    "Right: the model's pick (Eintracht Frankfurt win) had 46%.",
     "Match events: UNKNOWN (no event feed for this game)."
    ]
   },
@@ -801,18 +801,18 @@
   {
    "ko_nz": "Sun 06 Dec 04:00",
    "league": "EPL",
-   "match": "Manchester United v Coventry City",
-   "pick": "Manchester United win",
-   "chance": 0.634,
+   "match": "Leeds United v Ipswich Town",
+   "pick": "Leeds United win",
+   "chance": 0.652,
    "label": "Swing",
-   "called": "2-1",
-   "actual": "3-1",
+   "called": "2-0",
+   "actual": "2-1",
    "right": true,
    "exact": false,
-   "goals": 4,
-   "over_chance": 0.638,
+   "goals": 3,
+   "over_chance": 0.593,
    "why": [
-    "Right: the model's pick (Manchester United win) had 63%.",
+    "Right: the model's pick (Leeds United win) had 65%.",
     "Match events: UNKNOWN (no event feed for this game)."
    ]
   },
@@ -856,18 +856,36 @@
   {
    "ko_nz": "Sun 06 Dec 04:00",
    "league": "EPL",
-   "match": "Leeds United v Ipswich Town",
-   "pick": "Leeds United win",
-   "chance": 0.652,
+   "match": "Manchester United v Coventry City",
+   "pick": "Manchester United win",
+   "chance": 0.634,
    "label": "Swing",
-   "called": "2-0",
-   "actual": "2-1",
+   "called": "2-1",
+   "actual": "3-1",
    "right": true,
    "exact": false,
-   "goals": 3,
-   "over_chance": 0.593,
+   "goals": 4,
+   "over_chance": 0.638,
    "why": [
-    "Right: the model's pick (Leeds United win) had 65%.",
+    "Right: the model's pick (Manchester United win) had 63%.",
+    "Match events: UNKNOWN (no event feed for this game)."
+   ]
+  },
+  {
+   "ko_nz": "Sun 06 Dec 03:30",
+   "league": "Bundesliga",
+   "match": "RB Leipzig v Mainz",
+   "pick": "RB Leipzig win",
+   "chance": 0.626,
+   "label": "Swing",
+   "called": "2-1",
+   "actual": "1-3",
+   "right": false,
+   "exact": false,
+   "goals": 4,
+   "over_chance": 0.742,
+   "why": [
+    "Wrong: the model had RB Leipzig win at 63%; the actual result (away win) had 18%, an upset.",
     "Match events: UNKNOWN (no event feed for this game)."
    ]
   },
@@ -886,6 +904,24 @@
    "over_chance": 0.7,
    "why": [
     "Right: the model's pick (Augsburg win) had 49%.",
+    "Match events: UNKNOWN (no event feed for this game)."
+   ]
+  },
+  {
+   "ko_nz": "Sun 06 Dec 03:30",
+   "league": "Bundesliga",
+   "match": "Bayer Leverkusen v Borussia Monchengladbach",
+   "pick": "Bayer Leverkusen win",
+   "chance": 0.756,
+   "label": "Banker",
+   "called": "2-0",
+   "actual": "3-1",
+   "right": true,
+   "exact": false,
+   "goals": 4,
+   "over_chance": 0.729,
+   "why": [
+    "Right: the model's pick (Bayer Leverkusen win) had 76%.",
     "Match events: UNKNOWN (no event feed for this game)."
    ]
   },
@@ -922,42 +958,6 @@
    "over_chance": 0.646,
    "why": [
     "Wrong: the model had Freiburg win at 52%; the actual result (draw) had 25%, an upset.",
-    "Match events: UNKNOWN (no event feed for this game)."
-   ]
-  },
-  {
-   "ko_nz": "Sun 06 Dec 03:30",
-   "league": "Bundesliga",
-   "match": "RB Leipzig v Mainz",
-   "pick": "RB Leipzig win",
-   "chance": 0.626,
-   "label": "Swing",
-   "called": "2-1",
-   "actual": "1-3",
-   "right": false,
-   "exact": false,
-   "goals": 4,
-   "over_chance": 0.742,
-   "why": [
-    "Wrong: the model had RB Leipzig win at 63%; the actual result (away win) had 18%, an upset.",
-    "Match events: UNKNOWN (no event feed for this game)."
-   ]
-  },
-  {
-   "ko_nz": "Sun 06 Dec 03:30",
-   "league": "Bundesliga",
-   "match": "Bayer Leverkusen v Borussia Monchengladbach",
-   "pick": "Bayer Leverkusen win",
-   "chance": 0.756,
-   "label": "Banker",
-   "called": "2-0",
-   "actual": "3-1",
-   "right": true,
-   "exact": false,
-   "goals": 4,
-   "over_chance": 0.729,
-   "why": [
-    "Right: the model's pick (Bayer Leverkusen win) had 76%.",
     "Match events: UNKNOWN (no event feed for this game)."
    ]
   },
@@ -1017,24 +1017,6 @@
   },
   {
    "ko_nz": "Sat 05 Dec 08:45",
-   "league": "Serie A",
-   "match": "Bologna v Roma",
-   "pick": "Roma win",
-   "chance": 0.524,
-   "label": "Swing",
-   "called": "0-2",
-   "actual": "1-0",
-   "right": false,
-   "exact": false,
-   "goals": 1,
-   "over_chance": 0.52,
-   "why": [
-    "Wrong: the model had Roma win at 52%; the actual result (home win) had 22%, an upset.",
-    "Match events: UNKNOWN (no event feed for this game)."
-   ]
-  },
-  {
-   "ko_nz": "Sat 05 Dec 08:45",
    "league": "Ligue 1",
    "match": "Toulouse v Paris Saint-Germain",
    "pick": "Paris Saint-Germain win",
@@ -1048,6 +1030,24 @@
    "over_chance": 0.687,
    "why": [
     "Right: the model's pick (Paris Saint-Germain win) had 65%.",
+    "Match events: UNKNOWN (no event feed for this game)."
+   ]
+  },
+  {
+   "ko_nz": "Sat 05 Dec 08:45",
+   "league": "Serie A",
+   "match": "Bologna v Roma",
+   "pick": "Roma win",
+   "chance": 0.524,
+   "label": "Swing",
+   "called": "0-2",
+   "actual": "1-0",
+   "right": false,
+   "exact": false,
+   "goals": 1,
+   "over_chance": 0.52,
+   "why": [
+    "Wrong: the model had Roma win at 52%; the actual result (home win) had 22%, an upset.",
     "Match events: UNKNOWN (no event feed for this game)."
    ]
   },
@@ -1109,18 +1109,36 @@
   {
    "ko_nz": "Thu 03 Dec 09:15",
    "league": "EPL",
-   "match": "Brentford v Arsenal",
-   "pick": "Arsenal win",
-   "chance": 0.468,
+   "match": "Aston Villa v Everton",
+   "pick": "Aston Villa win",
+   "chance": 0.482,
    "label": "Swing",
-   "called": "1-2",
-   "actual": "1-1",
-   "right": false,
+   "called": "2-0",
+   "actual": "2-1",
+   "right": true,
    "exact": false,
-   "goals": 2,
-   "over_chance": 0.53,
+   "goals": 3,
+   "over_chance": 0.531,
    "why": [
-    "Wrong: the model had Arsenal win at 47%; the actual result (draw) had 27%, an upset.",
+    "Right: the model's pick (Aston Villa win) had 48%.",
+    "Match events: UNKNOWN (no event feed for this game)."
+   ]
+  },
+  {
+   "ko_nz": "Thu 03 Dec 09:15",
+   "league": "EPL",
+   "match": "Newcastle United v Manchester United",
+   "pick": "Newcastle United win",
+   "chance": 0.411,
+   "label": "Swing",
+   "called": "2-1",
+   "actual": "2-1",
+   "right": true,
+   "exact": true,
+   "goals": 3,
+   "over_chance": 0.675,
+   "why": [
+    "Right: the model's pick (Newcastle United win) had 41%.",
     "Match events: UNKNOWN (no event feed for this game)."
    ]
   },
@@ -1146,36 +1164,18 @@
   {
    "ko_nz": "Thu 03 Dec 09:15",
    "league": "EPL",
-   "match": "Newcastle United v Manchester United",
-   "pick": "Newcastle United win",
-   "chance": 0.411,
+   "match": "Brentford v Arsenal",
+   "pick": "Arsenal win",
+   "chance": 0.468,
    "label": "Swing",
-   "called": "2-1",
-   "actual": "2-1",
-   "right": true,
-   "exact": true,
-   "goals": 3,
-   "over_chance": 0.675,
-   "why": [
-    "Right: the model's pick (Newcastle United win) had 41%.",
-    "Match events: UNKNOWN (no event feed for this game)."
-   ]
-  },
-  {
-   "ko_nz": "Thu 03 Dec 09:15",
-   "league": "EPL",
-   "match": "Aston Villa v Everton",
-   "pick": "Aston Villa win",
-   "chance": 0.482,
-   "label": "Swing",
-   "called": "2-0",
-   "actual": "2-1",
-   "right": true,
+   "called": "1-2",
+   "actual": "1-1",
+   "right": false,
    "exact": false,
-   "goals": 3,
-   "over_chance": 0.531,
+   "goals": 2,
+   "over_chance": 0.53,
    "why": [
-    "Right: the model's pick (Aston Villa win) had 48%.",
+    "Wrong: the model had Arsenal win at 47%; the actual result (draw) had 27%, an upset.",
     "Match events: UNKNOWN (no event feed for this game)."
    ]
   },
@@ -1194,24 +1194,6 @@
    "over_chance": 0.611,
    "why": [
     "Right: the model's pick (Liverpool win) had 73%.",
-    "Match events: UNKNOWN (no event feed for this game)."
-   ]
-  },
-  {
-   "ko_nz": "Thu 03 Dec 08:30",
-   "league": "EPL",
-   "match": "Hull City v Nottingham Forest",
-   "pick": "Nottingham Forest win",
-   "chance": 0.46,
-   "label": "Swing",
-   "called": "0-1",
-   "actual": "1-1",
-   "right": false,
-   "exact": false,
-   "goals": 2,
-   "over_chance": 0.476,
-   "why": [
-    "Wrong: the model had Nottingham Forest win at 46%; the actual result (draw) had 28%, an upset.",
     "Match events: UNKNOWN (no event feed for this game)."
    ]
   },
@@ -1252,6 +1234,24 @@
    ]
   },
   {
+   "ko_nz": "Thu 03 Dec 08:30",
+   "league": "EPL",
+   "match": "Hull City v Nottingham Forest",
+   "pick": "Nottingham Forest win",
+   "chance": 0.46,
+   "label": "Swing",
+   "called": "0-1",
+   "actual": "1-1",
+   "right": false,
+   "exact": false,
+   "goals": 2,
+   "over_chance": 0.476,
+   "why": [
+    "Wrong: the model had Nottingham Forest win at 46%; the actual result (draw) had 28%, an upset.",
+    "Match events: UNKNOWN (no event feed for this game)."
+   ]
+  },
+  {
    "ko_nz": "Thu 03 Dec 07:00",
    "league": "La Liga",
    "match": "Real Sociedad v Real Madrid",
@@ -1272,24 +1272,6 @@
   {
    "ko_nz": "Tue 01 Dec 09:15",
    "league": "Primeira Liga",
-   "match": "Casa Pia v Sp Braga",
-   "pick": "Sp Braga win",
-   "chance": 0.651,
-   "label": "Swing",
-   "called": "0-2",
-   "actual": "1-1",
-   "right": false,
-   "exact": false,
-   "goals": 2,
-   "over_chance": 0.476,
-   "why": [
-    "Wrong: the model had Sp Braga win at 65%; the actual result (draw) had 22%, an upset.",
-    "Match events: UNKNOWN (no event feed for this game)."
-   ]
-  },
-  {
-   "ko_nz": "Tue 01 Dec 09:15",
-   "league": "Primeira Liga",
    "match": "Benfica v Famalicao",
    "pick": "Benfica win",
    "chance": 0.808,
@@ -1302,6 +1284,24 @@
    "over_chance": 0.67,
    "why": [
     "Right: the model's pick (Benfica win) had 81%.",
+    "Match events: UNKNOWN (no event feed for this game)."
+   ]
+  },
+  {
+   "ko_nz": "Tue 01 Dec 09:15",
+   "league": "Primeira Liga",
+   "match": "Casa Pia v Sp Braga",
+   "pick": "Sp Braga win",
+   "chance": 0.651,
+   "label": "Swing",
+   "called": "0-2",
+   "actual": "1-1",
+   "right": false,
+   "exact": false,
+   "goals": 2,
+   "over_chance": 0.476,
+   "why": [
+    "Wrong: the model had Sp Braga win at 65%; the actual result (draw) had 22%, an upset.",
     "Match events: UNKNOWN (no event feed for this game)."
    ]
   },
@@ -1619,42 +1619,6 @@
   {
    "ko_nz": "Mon 30 Nov 03:05",
    "league": "EPL",
-   "match": "Sunderland v Tottenham",
-   "pick": "Tottenham win",
-   "chance": 0.48,
-   "label": "Swing",
-   "called": "0-2",
-   "actual": "0-2",
-   "right": true,
-   "exact": true,
-   "goals": 2,
-   "over_chance": 0.471,
-   "why": [
-    "Right: the model's pick (Tottenham win) had 48%.",
-    "Match events: UNKNOWN (no event feed for this game)."
-   ]
-  },
-  {
-   "ko_nz": "Mon 30 Nov 03:05",
-   "league": "EPL",
-   "match": "Fulham v Bournemouth",
-   "pick": "Bournemouth win",
-   "chance": 0.362,
-   "label": "Swing",
-   "called": "1-2",
-   "actual": "1-2",
-   "right": true,
-   "exact": true,
-   "goals": 3,
-   "over_chance": 0.528,
-   "why": [
-    "Right: the model's pick (Bournemouth win) had 36%.",
-    "Match events: UNKNOWN (no event feed for this game)."
-   ]
-  },
-  {
-   "ko_nz": "Mon 30 Nov 03:05",
-   "league": "EPL",
    "match": "Crystal Palace v Hull City",
    "pick": "Crystal Palace win",
    "chance": 0.475,
@@ -1687,6 +1651,42 @@
    "why": [
     "Wrong: the model had Brighton win at 63%; the actual result (away win) had 16%, an upset.",
     "Goals well below forecast: 1 v 3.2 expected.",
+    "Match events: UNKNOWN (no event feed for this game)."
+   ]
+  },
+  {
+   "ko_nz": "Mon 30 Nov 03:05",
+   "league": "EPL",
+   "match": "Fulham v Bournemouth",
+   "pick": "Bournemouth win",
+   "chance": 0.362,
+   "label": "Swing",
+   "called": "1-2",
+   "actual": "1-2",
+   "right": true,
+   "exact": true,
+   "goals": 3,
+   "over_chance": 0.528,
+   "why": [
+    "Right: the model's pick (Bournemouth win) had 36%.",
+    "Match events: UNKNOWN (no event feed for this game)."
+   ]
+  },
+  {
+   "ko_nz": "Mon 30 Nov 03:05",
+   "league": "EPL",
+   "match": "Sunderland v Tottenham",
+   "pick": "Tottenham win",
+   "chance": 0.48,
+   "label": "Swing",
+   "called": "0-2",
+   "actual": "0-2",
+   "right": true,
+   "exact": true,
+   "goals": 2,
+   "over_chance": 0.471,
+   "why": [
+    "Right: the model's pick (Tottenham win) had 48%.",
     "Match events: UNKNOWN (no event feed for this game)."
    ]
   }
