@@ -1,6 +1,12 @@
 {
- "updated": "2026-12-15 19:35 NZ",
+ "updated": "2026-12-19 09:33 NZ",
  "rounds": [
+  {
+   "tag": "2026-12-19-0928",
+   "file": "rounds/2026-12-19-0928.json",
+   "title": "FBL Pundit, Sat 19 Dec",
+   "stamp": "Sat 19 Dec 09:28 NZ"
+  },
   {
    "tag": "2026-12-15-1930",
    "file": "rounds/2026-12-15-1930.json",
@@ -78,12 +84,6 @@
    "file": "rounds/2026-11-29-0153.json",
    "title": "FBL Pundit, Sun 29 Nov",
    "stamp": "Sun 29 Nov 01:53 NZ"
-  },
-  {
-   "tag": "2026-11-28-0752",
-   "file": "rounds/2026-11-28-0752.json",
-   "title": "FBL Pundit, Sat 28 Nov",
-   "stamp": "Sat 28 Nov 07:52 NZ"
   }
  ]
 }
